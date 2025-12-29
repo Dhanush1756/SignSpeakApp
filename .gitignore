@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets & videos
+data/
+asl_gifs/
+*.mp4
+*.avi
+*.zip
+
+# ML models
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# NumPy arrays
+*.npy
+
+# Logs
+logs/
+
+# OS
+.DS_Store
