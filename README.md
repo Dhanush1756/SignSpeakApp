@@ -108,11 +108,5 @@ SignSpeakApp/
 - Logs are saved to `logs/session.txt`; exports go to `logs/session_export_<timestamp>.txt`.
 - Currently trained/tested on hand-only gestures (no facial expression or body pose tracking).
 
-## Roadmap ideas
-- [ ] Move API key to environment variables / config file
-- [ ] Add support for two-handed and facial-expression-dependent signs
-- [ ] Package as a standalone executable
-- [ ] Add a sample dataset or pretrained model download link
 
-## License
-Not specified yet — consider adding a `LICENSE` file (MIT is a common default for student/open projects).
+
